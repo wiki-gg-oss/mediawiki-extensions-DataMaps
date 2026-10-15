@@ -11,6 +11,8 @@
 		]
 	},
 	"datamap-ve-to-load": "يرجى الانتظار أثناء تحميل المحرر المرئي...",
+	"datamap-ve-cannot-edit-mixins": "لا يدعم المحرر المرئي حاليًا خاصية Mix-ins.",
+	"datamap-ve-error-cannot-open-validation-errors": "<b>المحرر المرئي غير متاح بسبب وجود أخطاء في شفرة المصدر الخاصة بالخريطة:</b><br/> $1",
 	"datamap-ve-needs-fallback-to-source": "لا يمكن تعديل صفحة الخريطة هذه باستخدام المحرر المرئي. يُرجى استخدام [$1 المحرر المصدري] بدلاً من ذلك.",
 	"datamap-ve-experimental": "محرر الخرائط المرئي لا يزال تجريبيًّا",
 	"datamap-ve-experimental-close": "أغلق",
