@@ -1,6 +1,7 @@
 {
 	"@metadata": {
 		"authors": [
+			"LProfo",
 			"Rulebased"
 		]
 	},
@@ -12,7 +13,7 @@
 	"datamap-vec-crs-percent": "درصد (0-100%)",
 	"datamap-vec-select-background": "تصویر زمینه",
 	"datamap-vec-note-image-size": "اندازه : $ 1× $2",
-	"datamap-vec-error-poor-file-type": "این نوع فایل ممکن است عملکرد ضعیفی در شبکه‌های محدود داشته باشد. حتی‌الامکان از فایل‌های JPEG استفاده کنید.",
+	"datamap-vec-error-poor-file-type": "این نوع پرونده ممکن است عملکرد ضعیفی در شبکه‌های محدود داشته باشد. تا جای ممکن از پرونده‌های JPEG استفاده کنید.",
 	"datamap-vec-submit": "ادامه",
 	"datamap-vec-example-group-id": "نمونه",
 	"datamap-vec-example-group-name": "گروه نمونه"
